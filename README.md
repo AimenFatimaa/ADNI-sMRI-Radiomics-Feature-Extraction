@@ -84,15 +84,14 @@ ADNI-sMRI-Radiomics-Feature-Extraction/
 ├── README.md
 ├── sMCI_radiomics_extraction.ipynb
 │
-└── sample_output/
-    └── sample_radiomic_features.xlsx
+└──  sample_radiomic_features.csv
 ```
 
 ## Sample Output
 
-A small sample of the extracted radiomic features is provided in the `sample_output` directory.
+A small sample of the extracted radiomic features is provided as csv file
 
-The Excel file contains selected feature columns and a limited number of anonymized sample rows to demonstrate the structure and format of the extraction output.
+The file contains selected feature columns and a limited number sample rows to demonstrate the structure and format of the extraction output.
 
 It is provided for demonstration purposes and does not represent the complete feature dataset.
 
